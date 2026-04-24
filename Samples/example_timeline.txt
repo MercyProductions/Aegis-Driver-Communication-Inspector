@@ -1,0 +1,14 @@
+Aegis Driver Communication Inspector Timeline
+
+Drivers:
+  - exampledrv | service=exampledrv | loaded=yes | signature=Trusted
+
+Devices:
+  - \\.\ExampleDrv | driver=exampledrv | service=exampledrv | watched=yes
+
+Events:
+  [2026-04-24 06:12:04] ServiceCreated | Driver service discovered | driver=exampledrv | process= (0) | device=
+  [2026-04-24 06:12:05] DeviceDiscovered | Device namespace entry discovered | driver=exampledrv | process= (0) | device=\\.\ExampleDrv
+  [2026-04-24 06:12:07] HandleOpened | Device handle opened | driver= | process=ExampleClient.exe (5024) | device=\\.\ExampleDrv
+  [2026-04-24 06:12:08] DeviceIoControl | DeviceIoControl observed | driver=exampledrv | process=ExampleClient.exe (5024) | device=\Device\ExampleDrv
+  [2026-04-24 06:12:09] MemoryChanged | Process memory profile changed while interacting with a driver | driver= | process=ExampleClient.exe (5024) | device=

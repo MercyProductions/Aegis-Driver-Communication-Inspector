@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11709.299 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Aegis Driver Communication Inspector", "Driver Communication Inspector\Driver Communication Inspector.vcxproj", "{B78DA2B7-5D94-4EB9-AB9E-74A5FF1F4E6A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Aegis Comm Inspector Driver", "Aegis-Comm-Inspector\Aegis-Comm-Inspector.vcxproj", "{5D551A12-1CC5-468F-0DD9-F252E6DAD139}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B78DA2B7-5D94-4EB9-AB9E-74A5FF1F4E6A}.Debug|x64.ActiveCfg = Debug|x64
+		{B78DA2B7-5D94-4EB9-AB9E-74A5FF1F4E6A}.Debug|x64.Build.0 = Debug|x64
+		{B78DA2B7-5D94-4EB9-AB9E-74A5FF1F4E6A}.Debug|x86.ActiveCfg = Debug|Win32
+		{B78DA2B7-5D94-4EB9-AB9E-74A5FF1F4E6A}.Debug|x86.Build.0 = Debug|Win32
+		{B78DA2B7-5D94-4EB9-AB9E-74A5FF1F4E6A}.Release|x64.ActiveCfg = Release|x64
+		{B78DA2B7-5D94-4EB9-AB9E-74A5FF1F4E6A}.Release|x64.Build.0 = Release|x64
+		{B78DA2B7-5D94-4EB9-AB9E-74A5FF1F4E6A}.Release|x86.ActiveCfg = Release|Win32
+		{B78DA2B7-5D94-4EB9-AB9E-74A5FF1F4E6A}.Release|x86.Build.0 = Release|Win32
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Debug|x64.ActiveCfg = Debug|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Debug|x64.Build.0 = Debug|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Debug|x64.Deploy.0 = Debug|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Debug|x86.ActiveCfg = Debug|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Debug|x86.Build.0 = Debug|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Debug|x86.Deploy.0 = Debug|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Release|x64.ActiveCfg = Release|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Release|x64.Build.0 = Release|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Release|x64.Deploy.0 = Release|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Release|x86.ActiveCfg = Release|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Release|x86.Build.0 = Release|x64
+		{5D551A12-1CC5-468F-0DD9-F252E6DAD139}.Release|x86.Deploy.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E938758F-725E-4E4F-A448-B64F7A76A109}
+	EndGlobalSection
+EndGlobal

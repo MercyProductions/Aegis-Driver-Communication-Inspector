@@ -1,0 +1,56 @@
+;
+; Aegis-Comm-Inspector.inf
+;
+
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = System
+ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider    = %ManufacturerName%
+CatalogFile = Aegis-Comm-Inspector.cat
+DriverVer   = ; TODO: set DriverVer in stampinf property pages
+PnpLockdown = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+AegisCommInspectorDriver.sys = 1,,
+
+;*****************************************
+; Install Section
+;*****************************************
+
+[Manufacturer]
+%ManufacturerName% = Standard,NT$ARCH$.10.0...16299 ; %13% support introduced in build 16299
+
+[Standard.NT$ARCH$.10.0...16299]
+%Aegis-Comm-Inspector.DeviceDesc% = Aegis-Comm-Inspector_Device, Root\AegisCommInspector
+
+[Aegis-Comm-Inspector_Device.NT]
+CopyFiles = File_Copy
+
+[File_Copy]
+AegisCommInspectorDriver.sys
+
+;-------------- Service installation
+[Aegis-Comm-Inspector_Device.NT.Services]
+AddService = Aegis-Comm-Inspector,%SPSVCINST_ASSOCSERVICE%, Aegis-Comm-Inspector_Service_Inst
+
+; -------------- Aegis-Comm-Inspector driver install sections
+[Aegis-Comm-Inspector_Service_Inst]
+DisplayName    = %Aegis-Comm-Inspector.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %13%\AegisCommInspectorDriver.sys
+
+[Strings]
+SPSVCINST_ASSOCSERVICE = 0x00000002
+ManufacturerName = "Aegis"
+DiskName = "Aegis Comm Inspector Installation Disk"
+Aegis-Comm-Inspector.DeviceDesc = "Aegis Driver Communication Inspector Observer"
+Aegis-Comm-Inspector.SVCDESC = "Aegis Driver Communication Inspector Kernel Monitor"
